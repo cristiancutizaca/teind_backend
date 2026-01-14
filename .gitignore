@@ -1,0 +1,102 @@
+# ------------------------------
+# Node / package managers
+# ------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+logs/
+*.tgz
+
+# Yarn (v2/v3 - PnP)
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# pnpm
+.pnpm-store/
+
+# ------------------------------
+# Environment / secrets
+# ------------------------------
+.env
+.env.*
+!.env.example
+
+# ------------------------------
+# Build outputs
+# ------------------------------
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+
+# Next.js
+.next/
+.vercel/
+
+# NestJS (si aplica)
+# dist/ (ya cubierto arriba)
+
+# ------------------------------
+# TypeScript
+# ------------------------------
+*.tsbuildinfo
+next-env.d.ts
+
+# ------------------------------
+# Caches
+# ------------------------------
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.vscode-test/
+.dynamodb/
+.firebase/
+.serverless/
+.fusebox/
+.web_modules/
+.svelte-kit/
+.vite/
+
+# ------------------------------
+# OS / Editor
+# ------------------------------
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# ------------------------------
+# Misc
+# ------------------------------
+report.*.json
+pids/
+*.pid
+*.seed
+*.pid.lock
+.tern-port
+.lock-wscript
+bower_components/
+jspm_packages/
